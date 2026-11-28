@@ -2,6 +2,14 @@
 
 </build>
   <build>
+	<name>THE WIZARD BUILD</name>
+	<version>1.0</version>
+	<url>https://rebrand.ly/WIZARD1</url>
+	<icon>https://imgur.com/fHfE59j.jpg</icon>
+	<fanart>https://imgur.com/fHfE59j.jpg</fanart>
+	<description>THE WIZARD BUILD</description>	  
+ </build>
+  <build>
 	<name>UNIVERSAL MEDIA</name>
 	<version>1.0</version>
 	<url>https://rebrand.ly/UNIVERSALMEDIA1</url>
