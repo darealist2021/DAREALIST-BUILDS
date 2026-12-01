@@ -232,6 +232,14 @@
 	<description>TECH NICK SECTION</description>	  
  </build>
   <build>
+	<name>THE SPANISH</name>
+	<version>1.5</version>
+	<url>https://tinyurl.com/spanishbuild1-5</url>
+	<icon>https://imgur.com/rQWk5hQ.jpg</icon>
+	<fanart>https://imgur.com/rQWk5hQ.jpg</fanart>
+	<description>SPANISH CONTENT</description>	  
+</build>
+  <build>
 	<name>FIRESTICK THAT</name>
 	<version>2.2</version>
 	<url>https://tinyurl.com/firestickthat2-2</url>
