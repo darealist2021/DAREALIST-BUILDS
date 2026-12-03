@@ -1,6 +1,14 @@
 <builds>
 
 </build>
+ <build>
+	<name>MERRY CHRISTMAS</name>
+	<version>1.0</version>
+	<url>https://rebrand.ly/christmasv-1</url>
+	<icon>https://imgur.com/hixylyR.jpg</icon>
+	<fanart>https://imgur.com/hixylyR.jpg</fanart>
+	<description>MERRY CHRISTMAS</description>	  
+ </build>
   <build>
 	<name>THE WIZARD BUILD</name>
 	<version>1.0</version>
@@ -210,7 +218,7 @@
  <build>
 	<name>BRAD'S TV</name>
 	<version>3.7</version>
-	<url>https://tinyurl.com/bradstv3-7</url>
+	<url>https://rebrand.ly/bradtv3-7</url>
 	<icon>https://imgur.com/3joSsNu.jpg</icon>
 	<fanart>https://imgur.com/3joSsNu.jpg</fanart>
 	<description>BRAD'S TV</description>
