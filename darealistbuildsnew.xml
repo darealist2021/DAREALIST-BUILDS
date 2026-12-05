@@ -10,6 +10,14 @@
 	<description>MERRY CHRISTMAS</description>	  
  </build>
   <build>
+	<name>GTA 6 </name>
+	<version>1.2</version>
+	<url>https://rebrand.ly/GTA1-2</url>
+	<icon>https://imgur.com/xVbLDpM.jpg</icon>
+	<fanart>https://imgur.com/xVbLDpM.jpg</fanart>
+	<description>GRAND THEFT AUTO 6 THEME</description>	  
+ </build>
+  <build>
 	<name>THE WIZARD BUILD</name>
 	<version>1.1</version>
 	<url>https://rebrand.ly/WIZARD1-1</url>
