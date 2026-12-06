@@ -1,6 +1,14 @@
 <builds>
 
 </build>
+ <build>
+	<name>WATCHBOX</name>
+	<version>1.0</version>
+	<url>https://www.dropbox.com/scl/fi/uq3k4qbeyvekmcb0cjxtt/WATCHBOX-FINAL-V1.zip?rlkey=nxn4695t84t7686dhzd87r3of&st=8ig5uwsy&dl=1</url>
+	<icon>https://imgur.com/XEmb8VI.jpg</icon>
+	<fanart>https://imgur.com/XEmb8VI.jpg</fanart>
+	<description>WATCHBOX IS A NETFLIX STYLE BUILD</description>	  
+ </build>
   <build>
 	<name>MERRY CHRISTMAS</name>
 	<version>1.0</version>
