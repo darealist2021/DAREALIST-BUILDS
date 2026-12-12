@@ -250,8 +250,8 @@
 </build>
  <build>
 	<name>BRAD'S TV</name>
-	<version>3.8</version>
-	<url>https://www.dropbox.com/scl/fi/jp8bzgb4cqbiaq838k2hx/BRADSTV3.8.zip?rlkey=dhesm1xxlr801wdyh6edeic72&st=bstidv93&dl=1</url>
+	<version>3.9</version>
+	<url>https://www.dropbox.com/scl/fi/2bf2fwu5ws5bb0gbekr64/BRADSTV3.9.zip?rlkey=aum5tqn9kuhv12ee0zhbiuyut&st=eu8ew33p&dl=1</url>
 	<icon>https://imgur.com/3joSsNu.jpg</icon>
 	<fanart>https://imgur.com/3joSsNu.jpg</fanart>
 	<description>BRAD'S TV</description>
@@ -361,14 +361,22 @@
 	<description>JUST SCRUBS</description>	  
 </build>
 <build>
-	<name>POWER</name>
+	<name>DAYWALKER</name>
 	<version>2.7</version>
-	<url>https://tinyurl.com/2pet4zf9</url>
-	<icon>https://imgur.com/QLCB8aw.jpg</icon>
-	<fanart>https://imgur.com/QLCB8aw.jpg</fanart>
-	<description>POWER</description>	  
+	<url>https://www.dropbox.com/scl/fi/bgrmuo0x1vkf8amdfp2ys/Daywalker-2.7.zip?rlkey=7hktveblccf6kfnekh3vhs87l&st=vqrsld38&dl=1</url>
+	<icon>https://imgur.com/U6gaonG.jpg</icon>
+	<fanart>https://imgur.com/U6gaonG.jpg</fanart>
+	<description>DAYWALKER</description>	  
 </build>
-<build>
+ <build>
+	<name>SILK SPECTRE</name>
+	<version>2.1</version>
+	<url>https://www.dropbox.com/scl/fi/tm1lv0wku21pe9yxtn4wa/Silk-spectre-2.4.zip?rlkey=4rrdyztcxf5o2siupcawvzqq1&st=9ef3onr9&dl=1</url>
+	<icon>https://imgur.com/NP4VcAP.jpg</icon>
+	<fanart>https://imgur.com/NP4VcAP.jpg</fanart>
+	<description>SILK SPECTRE</description>
+</build>
+ <build>
 	<name>THE COMEDIAN</name>
 	<version>2.2</version>
 	<url>https://rebrand.ly/COMEDIAN2-2</url>
@@ -376,14 +384,13 @@
 	<fanart>https://imgur.com/W6kU9pb.jpg</fanart>
 	<description>THE COMEDIAN</description>	  
 </build>
-<build>
-	<name>iDEBRID</name>
-	<version>2.1</version>
-	<url>https://tinyurl.com/2p8y7ec6</url>
-	<icon>https://imgur.com/EneKDm5.jpg</icon>
-	<fanart>https://imgur.com/EneKDm5.jpg</fanart>
-	<description>iDEBRID.</description>
-	<preview>https://rumble.com/v6xef5m-tech-nicks-idebrid-kodi-build.html</preview>
+ <build>
+	<name>URBAN STILL</name>
+	<version>2.5</version>
+	<url>https://www.dropbox.com/scl/fi/dy5dgry3x6wtc0vskhxjc/Urban-Still-2.5.zip?rlkey=dlx921636sksm6w1kb0f7a8th&st=aj4447n1&dl=1</url>
+	<icon>https://imgur.com/usykcJZ.jpg</icon>
+	<fanart>https://imgur.com/usykcJZ.jpg</fanart>
+	<description>URBAN STILL</description>	  
 </build>
 <build>
 	<name>AFTER DARK</name>
