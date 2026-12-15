@@ -273,14 +273,30 @@
 	<description>TECH NICK SECTION</description>	  
 </build>
   <build>
+	<name>DARKSEID</name>
+	<version>2.6</version>
+	<url>https://tinyurl.com/darkseid2-6</url>
+	<icon>https://imgur.com/Jw9DgBu.jpg</icon>
+	<fanart>https://imgur.com/Jw9DgBu.jpg</fanart>
+	<description>DARKSEID</description>
+ </build>
+  <build>
+	<name>POPEYE</name>
+	<version>1.3</version>
+	<url>https://tinyurl.com/popeye1-3</url>
+	<icon>https://imgur.com/u5ksvRU.jpg</icon>
+	<fanart>https://imgur.com/u5ksvRU.jpg</fanart>
+	<description>POPEYE</description>	  
+ </build>
+  <build>
 	<name>THE SPANISH</name>
 	<version>1.6</version>
 	<url>https://rebrand.ly/The-Spanish1-6</url>
 	<icon>https://imgur.com/rQWk5hQ.jpg</icon>
 	<fanart>https://imgur.com/rQWk5hQ.jpg</fanart>
 	<description>SPANISH CONTENT</description>	  
-</build>
- <build>
+ </build>
+  <build>
 	<name>FIRESTICK THAT</name>
 	<version>2.3</version>
 	<url>https://rebrand.ly/FIRESTCIK2-3</url>
@@ -297,14 +313,14 @@
 	<description>SPIDER-NOIR</description>	  
  </build>
  <build>
-<build>
 	<name>NITE OWL</name>
 	<version>2.1</version>
 	<url>https://tinyurl.com/niteowl2-1</url>
 	<icon>https://imgur.com/c0AopRt.jpg</icon>
 	<fanart>https://imgur.com/c0AopRt.jpg</fanart>
 	<description>NITE OWL</description>
-<build>
+ </build>
+  <build>
 	<name>AFTER DARK LITE</name>
 	<version>1.5</version>
 	<url>https://rebrand.ly/AFTERDARKLITE1-5</url>
@@ -442,7 +458,7 @@
 	<icon>https://imgur.com/jsKdPar.jpg</icon>
 	<fanart>https://imgur.com/jsKdPar.jpg</fanart>
 	<description>iNON DEBRID</description>	  
-</build>
+ </build>
    <build>
 	<name>CINEMA</name>
 	<version>2.7</version>
