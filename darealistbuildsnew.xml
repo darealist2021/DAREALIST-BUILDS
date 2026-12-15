@@ -246,6 +246,22 @@
 	<icon>http://</icon>
 	<fanart>http://</fanart>
 	<description>TECH NICK SECTION</description>	  
+  </build>
+   <build>
+	<name>DARKSEID</name>
+	<version>2.6</version>
+	<url>https://tinyurl.com/darkseid2-6</url>
+	<icon>https://imgur.com/Jw9DgBu.jpg</icon>
+	<fanart>https://imgur.com/Jw9DgBu.jpg</fanart>
+	<description>DARKSEID</description>
+ </build>
+  <build>
+	<name>POPEYE</name>
+	<version>1.3</version>
+	<url>https://tinyurl.com/popeye1-3</url>
+	<icon>https://imgur.com/u5ksvRU.jpg</icon>
+	<fanart>https://imgur.com/u5ksvRU.jpg</fanart>
+	<description>POPEYE</description>	  
  </build>
   <build>
 	<name>THE SPANISH</name>
