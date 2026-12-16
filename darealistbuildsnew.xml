@@ -2,6 +2,14 @@
 
 </build>
   <build>
+	<name>LITTLE STREAMERS</name>
+	<version>1.0</version>
+	<url>https://rebrand.ly/LITTLE-STREAMERS-1</url>
+	<icon>https://imgur.com/oDps6AU.jpg</icon>
+	<fanart>https://imgur.com/oDps6AU.jpg</fanart>
+	<description>LITTLE STREAMERS</description>	  
+ </build>
+  <build>
 	<name>WATCHBOX</name>
 	<version>1.0</version>
 	<url>https://rebrand.ly/WATCHBOX1-0</url>
