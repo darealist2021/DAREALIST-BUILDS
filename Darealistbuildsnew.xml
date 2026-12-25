@@ -2,6 +2,14 @@
 
 </build>
   <build>
+	<name>STREAM ZONE</name>
+	<version>1.0</version>
+	<url>https://rebrand.ly/STREAMZONE1</url>
+	<icon>https://imgur.com/pBYLZDx.jpg</icon>
+	<fanart>https://imgur.com/pBYLZDx.jpg</fanart>
+	<description>STREAM ZONE</description>	  
+ </build>
+  <build>
 	<name>LITTLE STREAMERS</name>
 	<version>1.0</version>
 	<url>https://rebrand.ly/LITTLE-STREAMERV1</url>
