@@ -289,6 +289,14 @@
 	<description>TECH NICK SECTION</description>	  
 </build>
   <build>
+	<name>M'BAKU</name>
+	<version>1.0</version>
+	<url>https://tinyurl.com/NICKNEWBUILD</url>
+	<icon>https://imgur.com/2QuwKOj.jpg</icon>
+	<fanart>https://imgur.com/2QuwKOj.jpg</fanart>
+	<description>M'BAKU</description>	  
+</build>
+  <build>
 	<name>DARKSEID</name>
 	<version>2.6</version>
 	<url>https://tinyurl.com/darkseid2-6</url>
